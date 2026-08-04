@@ -1,0 +1,112 @@
+(footprint "5PinProg"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "bd495f13-092c-47e3-a46e-e8400f8cc9c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "5PinProg"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5a9adb56-17e4-4fbd-9541-d3f6cbcdfa18")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8bc5e566-46e4-45ae-887d-cb3a75ea5f73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4048031f-24f5-4571-9ca3-dd62236a15b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1 -6)
+		(end 1 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "bdc5b0b1-e16e-415b-83d3-35b384e4d142")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "242ade6f-4741-4f36-86b8-55788f27fa59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd circle
+		(at 0 -5.08)
+		(size 1.27 1.27)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c8f79df8-56d4-489f-b4d3-81b885e8249d")
+	)
+	(pad "2" smd circle
+		(at 0 -2.54)
+		(size 1.27 1.27)
+		(layers "F.Cu" "F.Mask")
+		(uuid "1a11520b-6a31-464d-a480-fb7651f204c4")
+	)
+	(pad "3" smd circle
+		(at 0 0)
+		(size 1.27 1.27)
+		(layers "F.Cu" "F.Mask")
+		(uuid "9465e30e-8ac9-411c-825e-8afebb333e46")
+	)
+	(pad "4" smd circle
+		(at 0 2.54)
+		(size 1.27 1.27)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c4738581-276c-416e-aa32-898aa3d70c92")
+	)
+	(pad "5" smd circle
+		(at 0 5.08)
+		(size 1.27 1.27)
+		(layers "F.Cu" "F.Mask")
+		(uuid "dc3dc8bc-b99a-41af-bd2a-78f637a48f4d")
+	)
+	(embedded_fonts no)
+)
