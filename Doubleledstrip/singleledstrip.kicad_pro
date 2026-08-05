@@ -563,7 +563,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "./pdf/pcb/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
